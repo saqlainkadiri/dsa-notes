@@ -6,3 +6,4 @@ Written with help from Claude.
 ## Search
 
 - [Binary search](search/binary-search.md)
+- [Search insert position](search/search-insert-position.md)
