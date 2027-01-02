@@ -7,3 +7,4 @@ Written with help from Claude.
 
 - [Binary search](search/binary-search.md)
 - [Search insert position](search/search-insert-position.md)
+- [First occurrence](search/first-occurrence.md)
